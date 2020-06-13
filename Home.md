@@ -1,0 +1,1 @@
+You need to enable the Issues tab, because users cannot submit problems with the framework.
